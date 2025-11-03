@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cotact page </title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+</head>
+
+<style>
+    input{
+        width: 50%;
+        margin-right: 25%;
+        margin-left: 25%;
+        height: 75px;
+    }
+    button{
+      width: 15%;
+      margin-right: 45%;
+      margin-left: 45%; 
+    }
+    textarea{
+         width: 50%;
+        margin-right: 25%;
+        margin-left: 25%;
+        height: 75px;
+    }
+    .text-center{
+      background-color: aqua;
+    }
+    .font{
+      font-size: xx-large;
+      font-weight: 800;
+    }
+   nav{
+      width: 100%;
+        text-decoration: none;
+        margin: 10px 50px;
+        background-color: green;
+        color: white;
+        text-align: center;
+        margin-right: auto;
+      
+    }
+    a{
+      width: 100%;
+      text-decoration: none;
+        margin: 10px 50px;
+        color: white;
+        text-align: center;
+    }
+
+
+</style>
+<body>
+    <nav>
+    <a href="index.html">Introduction</a>
+    <a href="Causes.html">Causes</a>
+    <a href="effects.html">Effects</a>
+    <a href="solutions.html">Solutions</a>
+    <a href="contact.html">Contact</a> 
+  </nav>
+
+     <div class="text-center ">
+    <h2 class="font">Contact Us</h2>
+    <form action="submit_form.php" method="POST">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required / class="form-cotrol mb-3">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required / class="form-cotrol mb-3">
+
+      <label for="subject">Subject</label>   
+      <input type="text" id="subject" name="subject" / class="form-cotrol mb-3">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required class="form-cotrol mb-3"></textarea>
+
+      <button type="submit" class="btn btn-outline-success">Send Message</button>
+    </form>
+    </div>
+</body>
+</html>
